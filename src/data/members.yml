@@ -443,6 +443,14 @@
   inspire: M.Pierini.1
   themes: [particle]
 
+- given_name: Andrew
+  surname: Pilkington
+  affiliation: University of Manchester
+  country: UK
+  roles: [fellow]
+  inspire: A.Pilkington.1
+  themes: [particle]
+
 - given_name: Annalisa
   surname: Pillepich
   affiliation: MPI Heidelberg
