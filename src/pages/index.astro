@@ -120,7 +120,7 @@ const domainBlocks = await Promise.all(domains.map(async d => ({ ...d, Content: 
       <div class="conf-info">
         <ConferenceContent />
         <p>{latest.name} took place in {latest.venue}, {latest.dates}.</p>
-        {upcoming && <p class="conf-next"><strong>{upcoming.name} will take place in {upcoming.venue}, {upcoming.dates.toLowerCase()}.</strong>{!upcoming.url && ' Exact dates will be announced here.'}</p>}
+        {upcoming && <p class="conf-next"><strong>{upcoming.name} will take place in {upcoming.venue}, {upcoming.dates}.</strong></p>}
         <div class="conf-actions">
           <a href={confLink} class="btn-primary" target={confLink.startsWith('http') ? '_blank' : undefined} rel="noopener">More information</a>
         </div>
